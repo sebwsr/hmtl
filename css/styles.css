@@ -1,0 +1,119 @@
+/* Tema oscuro principal */
+body {
+    padding-top: 56px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333;
+}
+
+/* Cards */
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #e0e0e0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-header, .card-footer {
+    background-color: #252525;
+    border-color: #333;
+}
+
+/* Formularios */
+.form-control {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #e0e0e0;
+}
+
+.form-control:focus {
+    background-color: #3d3d3d;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    color: #ffffff;
+}
+
+/* Carrusel */
+.carousel {
+    border: 4px solid #333;
+}
+
+.carousel-indicators li {
+    background-color: #666;
+}
+
+.carousel-indicators .active {
+    background-color: #007bff;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Jumbotron */
+.jumbotron {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    color: #e0e0e0;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    border-top: 1px solid #333;
+}
+
+/* Textos y enlaces */
+a {
+    color: #4da6ff;
+}
+
+a:hover {
+    color: #80bfff;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff;
+}
+
+.text-muted {
+    color: #a0a0a0 !important;
+}
+
+/* Botones */
+.btn-outline-primary {
+    color: #4da6ff;
+    border-color: #4da6ff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #4da6ff;
+    border-color: #4da6ff;
+    color: #121212;
+}
+
+/* Badges */
+.badge-primary {
+    background-color: #0066cc;
+}
+
+/* Tablas */
+.table {
+    color: #e0e0e0;
+}
+
+.table-dark {
+    background-color: #1e1e1e;
+}
